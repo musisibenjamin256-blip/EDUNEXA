@@ -1,0 +1,151 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build outputs and caches
+client/dist/
+server/dist/
+dist/
+build/
+.vite/
+.cache/
+coverage/
+
+# Local databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.backup
+*.dump
+
+*.bak
+
+# Local configuration and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Private school data and exports
+*student*export*
+*staff*export*
+*school*backup*
+*student*backup*
+*staff*backup*
+exports/
+private-data/
+backups/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local recovery archives
+EDUNEXA_RECOVERY_20261204/
+
+# Unrelated local Windows files
+Microsoft/
+
+# Internal security inspection report - pending review
+EDUNEXA-SECURITY-FINAL-INSPECTION.txt
+
+# Local backups and recovery copies
+*.bak
+*.backup
+*.backup-*
+*.zip
+
+# Local SQL drafts and review files
+*.sql
+!server/prisma/migrations/
+!server/prisma/migrations/**
+
+# Local environment files at every project level
+**/.env
+**/.env.*
+!.env.example
+
+
+# Local test-account and cleanup scripts
+server/cleanup-isolation-test.mjs
+server/cleanup-test-accounts.mjs
+server/create-secretary-test.mjs
+server/create-teacher-test.mjs
+server/inspect-test-accounts.mjs
+server/setup-isolation-test.mjs
+server/verify-test-account-cleanup.mjs
+
+# Previous client application versions
+client/src/*.before-*.jsx
+
+# Previous backend versions and patch copies
+server/src/*backup*.js
+server/src/*prepatch*.js
+server/src/*before*.js
+server/src/*incomplete-backup*.js
+server/src/*accidental*.js
+
+# Historical Prisma schema snapshots
+server/prisma/schema.backup.prisma
+server/prisma/schema-*.prisma
+server/prisma/schema.before-*.prisma
+
+# Local database inspection and baseline material
+server/*baseline*
+server/edunexa_before_staff_api_*/
+server/Inspect*.mjs
+server/inspect*.mjs
+server/inspect*.cjs
+server/check*.mjs
+server/check*.cjs
+server/audit*.cjs
+server/compare*.mjs
+server/verify*.mjs
+server/list-institutions-isolation.mjs
+
+# Local development helper scripts
+client/*.ps1
+server/*.ps1
+server/*.mjs
+server/*.cjs
+server/scripts/
+
+# Root-level local helper
+/fix-classes-button.ps1
+
+
+# Local assessment inspection scripts
+server/assessment-schemes-check.js
+server/check-assessment-migration.js
+server/check-assessment-table.js
+
+# Nested environment templates pending review
+client/.env.example
+server/.env.example
+
+# Local Docker configuration containing credentials
+docker-compose.yml
+
+# Seed file containing a hardcoded administrator password
+server/prisma/seed.js
+
+# Unnecessary nested VS Code workspace file
+server/src/client.code-workspace
+
+# Optional workspace configuration pending repair
+Caring-Heart-School.code-workspace
