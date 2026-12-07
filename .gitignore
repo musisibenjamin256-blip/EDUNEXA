@@ -149,3 +149,7 @@ server/src/client.code-workspace
 
 # Optional workspace configuration pending repair
 Caring-Heart-School.code-workspace
+
+# Dated recovery copies of the functional module gap register
+docs/product-management/EDUNEXA_CONSOLIDATED_FUNCTIONAL_MODULE_GAP_REGISTER_V0.1.md.before-*
+docs/product-management/EDUNEXA_CONSOLIDATED_FUNCTIONAL_MODULE_GAP_REGISTER_V0.1.md.preformat-backup-*
